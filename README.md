@@ -35,7 +35,7 @@ Requires Node 18+ (Node 22.6+ for `npm test`, which runs TypeScript natively).
 npm run build && cd dist && touch .nojekyll && git init -q -b gh-pages && git add -A   && git commit -qm deploy && git push -f https://github.com/sammyjel/compound-wahala.git gh-pages && rm -rf .git
 ```
 
-**Music:** original Suno tracks (made by Samuel) in `public/music/`, compressed to 112 kbps; the win/lose stings are 9-second cuts. The game works without them, and Music has its own toggle and volume in Settings.
+**Music:** original tracks synthesised from scratch by `scripts/music-gen.py` (numpy, no samples, no AI music service) into `public/music/` at 128 kbps; the win/lose stings are 9 seconds. The game works without them, and Music has its own toggle and volume in Settings.
 
 **Characters:** photoreal portraits of fictional people, generated locally with Z-Image Turbo (Pinokio / Wan2GP) by `art/gen.py`, then cut out with rembg (`art/process.py`) into `public/chars/` (328 KB total). To regenerate one: run `art/gen.py <id>` with the Pinokio venv python, pick a take in `art/picks.json`, then run `art/process.py`. The vector characters in `src/render/people.ts` remain as a fallback.
 
